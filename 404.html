@@ -11,26 +11,9 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#2eb8a3",
-                        "navy-dark": "#0D1B2A",
-                        "cream-bg": "#F5F0E8",
-                        "emergency-red": "#D32F2F"
-                    },
-                    fontFamily: {
-                        "display": ["Public Sans", "sans-serif"],
-                        "serif": ["Playfair Display", "serif"]
-                    }
-                }
-            }
-        }
-    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" /></noscript>
+    <link rel="stylesheet" href="/styles.min.css" />
     <style>
         body { font-family: 'Public Sans', sans-serif; }
         .serif-heading { font-family: 'Playfair Display', serif; }
